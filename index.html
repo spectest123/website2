@@ -6,7 +6,6 @@
   <title>ComputerFix - Service Komputer & Laptop Terbaik</title>
 
   <style>
-    /* CSS Variables untuk Theme */
     :root {
       --bg-body: #f4f4f4;
       --bg-surface: #ffffff;
@@ -100,14 +99,12 @@
       color: var(--primary);
     }
 
-    /* Active Navbar Style */
     .nav-links a.active {
       color: var(--primary);
       font-weight: bold;
       border-bottom: 2px solid var(--primary);
     }
 
-    /* Dark Mode Toggle Button */
     .theme-toggle {
       background: none;
       border: 2px solid var(--primary);
@@ -143,7 +140,6 @@
       flex: 1;
     }
 
-    /* Styling untuk gambar Hero */
     .hero img{
       width: 100%;
       max-width: 450px;
@@ -174,7 +170,6 @@
       transition: background 0.3s;
     }
 
-    /* Layout untuk bagian About */
     .about-container {
       display: flex;
       align-items: center;
@@ -194,7 +189,6 @@
       color: var(--text-muted);
     }
 
-    /* Styling untuk gambar About */
     .about-container img {
       width: 100%;
       max-width: 400px;
@@ -486,8 +480,7 @@
     // 4. Light / Dark Mode Logic
     const themeToggle = document.getElementById("themeToggle");
     const currentTheme = localStorage.getItem("theme");
-
-    // Cek local storage saat halaman dimuat
+    
     if (currentTheme === "dark") {
       document.documentElement.setAttribute("data-theme", "dark");
       themeToggle.innerHTML = "☀️ Light";
@@ -496,7 +489,6 @@
       themeToggle.innerHTML = "🌙 Dark";
     }
 
-    // Fungsi klik tombol toggle
     themeToggle.addEventListener("click", () => {
       let theme = document.documentElement.getAttribute("data-theme");
       
